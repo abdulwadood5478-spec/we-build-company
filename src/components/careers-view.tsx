@@ -54,7 +54,7 @@ export function CareersView() {
           <em>builds tomorrow.</em>
         </h1>
         <p className="text-sm text-[#68746c] leading-relaxed">
-          Founded in 2014, We Build Australia delivers public sector infrastructure, heritage restorations, civic amenities, and quality residential dwellings across Sydney and New South Wales. Explore our current career opportunities below.
+          Founded in 2014, We Build Australia delivers public sector infrastructure, heritage restorations, civic amenities, and quality residential dwellings across Sydney, NSW. Explore our current career opportunities below.
         </p>
 
         {/* Culture Highlights */}

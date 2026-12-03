@@ -339,7 +339,7 @@ class TransferStore {
         timestamp: new Date().toISOString(),
         action: 'revoked',
         details: 'Access revoked manually by Webuild engineering controller.',
-        location: 'Melbourne HQ, Australia',
+        location: 'Sydney, NSW',
       });
       this.persist();
     }

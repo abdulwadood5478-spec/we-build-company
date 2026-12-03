@@ -112,7 +112,7 @@ export function Footer({
       {/* Footer Bottom Strip (Screenshot 1: bottom) */}
       <div className="footer-bottom">
         <span>© 2014 – {new Date().getFullYear()} We Build Australia Pty Ltd. ABN 89 168 514 829.</span>
-        <span>Rooted in New South Wales. Building across Sydney & NSW.</span>
+        <span>Based in Sydney, NSW.</span>
       </div>
     </footer>
   );

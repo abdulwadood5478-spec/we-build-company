@@ -80,32 +80,8 @@ export const WEBUILD_COMPANY_DETAILS = {
   founded: '2014 in New South Wales',
   
   headquarters: {
-    melbourne: {
-      title: 'Sydney / North Sydney Head Office',
-      address: 'Level 19/99 Walker Street',
-      city: 'North Sydney',
-      state: 'NSW',
-      postcode: '2060',
-      phone: '+61 420 127 424',
-    },
     sydney: {
-      title: 'Sydney Operations Office',
-      address: 'Level 19/99 Walker Street',
-      city: 'North Sydney',
-      state: 'NSW',
-      postcode: '2060',
-      phone: '+61 420 127 424',
-    },
-    snowy: {
-      title: 'Regional NSW Projects Hub',
-      address: 'Regional Site Operations',
-      city: 'Sydney Metro & Regional NSW',
-      state: 'NSW',
-      postcode: '2000',
-      phone: '+61 420 127 424',
-    },
-    perth: {
-      title: 'Tender & Estimating Division',
+      title: 'Sydney Head Office',
       address: 'Level 19/99 Walker Street',
       city: 'North Sydney',
       state: 'NSW',

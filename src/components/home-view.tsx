@@ -99,7 +99,7 @@ export function HomeView({
           </h2>
 
           <p className="body-copy">
-            We Build Australia (We Build Australia Pty Ltd) is a New South Wales-based construction company founded in 2014 that delivers public sector, civic, and residential building projects across Sydney and New South Wales. Focused on preserving heritage assets, improving social housing, and supporting local neighborhoods with a hands-on senior leadership team managing projects from conception to handover.
+            We Build Australia (We Build Australia Pty Ltd) is a New South Wales-based construction company founded in 2014 that delivers public sector, civic, and residential building projects across Sydney, NSW. Focused on preserving heritage assets, improving social housing, and supporting local neighborhoods with a hands-on senior leadership team managing projects from conception to handover.
           </p>
 
           <button
@@ -144,7 +144,7 @@ export function HomeView({
             Enduring <em>quality.</em>
           </h2>
           <p>
-            Built to deliver high-quality infrastructure and building works for the public sector, government agencies, local councils, and housing bodies across Sydney and regional NSW.
+            Built to deliver high-quality infrastructure and building works for the public sector, government agencies, local councils, and housing bodies across Sydney, NSW.
           </p>
 
           <button

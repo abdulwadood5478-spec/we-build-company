@@ -29,11 +29,7 @@ export function Navbar({ activeTab, setActiveTab, onSearch }: NavbarProps) {
   };
 
   const worldwideRegions = [
-    { name: 'Australia & Pacific', desc: 'Sydney, Melbourne, Snowy Hydro 2.0, Perth', active: true },
-    { name: 'New Zealand', desc: 'Central Interceptor Auckland & rail transit', active: false },
-    { name: 'Italy & Europe', desc: 'Milan HQ, Genoa Bridge, Brenner Base Tunnel', active: false },
-    { name: 'North America', desc: 'USA & Canada transport and water infrastructure', active: false },
-    { name: 'Middle East', desc: 'Riyadh Metro, Red Sea project works', active: false },
+    { name: 'Sydney, NSW', desc: 'Sydney, New South Wales', active: true },
   ];
 
   return (

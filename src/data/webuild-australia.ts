@@ -60,7 +60,7 @@ export const WE_BUILD_AUSTRALIA_PROFILE = {
       title: 'Heritage Restoration',
       tagline: 'Preserving NSW\'s architectural history with artisanal precision',
       description:
-        'Restoring and conserving historical and heritage-listed buildings across Sydney and regional NSW. Our dedicated stonemasonry, joinery, and lime-mortar conservation methods have earned distinguished recognition including the National Trust Heritage Award.',
+        'Restoring and conserving historical and heritage-listed buildings across Sydney, NSW. Our dedicated stonemasonry, joinery, and lime-mortar conservation methods have earned distinguished recognition including the National Trust Heritage Award.',
       deliverables: [
         'Sandstone conservation, repointing, and structural seismic reinforcement',
         'Traditional timber joinery, slate roofing, and leadwork remediation',
@@ -351,7 +351,7 @@ export const WE_BUILD_AUSTRALIA_PROFILE = {
       id: 'wba-job-07',
       title: 'Work Health, Safety & Environment (WHS) Site Officer',
       division: 'Commercial & WHS',
-      location: 'Sydney & Regional NSW Projects',
+      location: 'Sydney, NSW',
       type: 'Full-time',
       salaryRange: '$110,000 - $130,000 + Super + Car',
       experience: '3+ years dedicated WHS on construction sites',
